@@ -1,0 +1,32 @@
+# --- Web / API ---
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-multipart>=0.0.17
+pydantic>=2.9
+pydantic-settings>=2.6
+email-validator>=2.2
+
+# --- Database ---
+sqlalchemy>=2.0.36
+psycopg[binary]>=3.2
+alembic>=1.14
+
+# --- Cryptography & auth ---
+cryptography>=43.0
+argon2-cffi>=23.1
+PyJWT>=2.10
+
+# --- Imaging / reports ---
+pillow>=11.0
+numpy>=2.1
+opencv-python-headless>=4.10
+reportlab>=4.2
+pypdf>=5.1
+
+# --- Testing ---
+pytest>=8.3
+httpx>=0.28
+
+# --- AI (install separately with the CUDA wheel index, see README) ---
+# torch>=2.6
+# torchvision>=0.21

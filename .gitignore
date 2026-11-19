@@ -1,0 +1,21 @@
+# secrets & key material
+backend/.env
+backend/keys/*.pem
+certs/*.pem
+# encrypted data / generated artefacts
+storage/encrypted/**
+!storage/encrypted/.gitkeep
+ml/dataset/chest_xray/
+ml/models/*.pt
+ml/models/*.sha256
+ml/evaluation/output/
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.db
+# node
+frontend/node_modules/
+frontend/dist/
+backend/medsecure_dev.db

@@ -1,0 +1,11 @@
+{
+  "name": "medsecure-ai",
+  "private": true,
+  "description": "MedSecure AI: run backend + frontend together",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:postgres": "node scripts/dev.mjs --postgres",
+    "test": "node scripts/dev.mjs --test",
+    "build": "npm --prefix frontend run build"
+  }
+}

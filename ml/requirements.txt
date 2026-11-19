@@ -1,0 +1,5 @@
+# Extra dependencies for training/evaluation (install into the backend venv).
+# PyTorch itself: see README (CUDA wheel index).
+scikit-learn>=1.5
+matplotlib>=3.9
+tqdm>=4.66

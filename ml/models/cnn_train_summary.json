@@ -1,0 +1,80 @@
+{
+  "arch": "cnn",
+  "model_version": "cnn-20261119-0728",
+  "best_epoch": 4,
+  "best_val_f1": 0.9516806722689076,
+  "best_val_metrics": {
+    "epoch": 4,
+    "train_loss": 0.15969227872668867,
+    "val_loss": 0.18645938554946093,
+    "accuracy": 0.9343794579172611,
+    "precision": 0.9977973568281938,
+    "recall": 0.9096385542168675,
+    "sensitivity": 0.9096385542168675,
+    "specificity": 0.9950738916256158,
+    "f1": 0.9516806722689076,
+    "auroc": 0.9900241359526777
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.38451503216891436,
+      "val_loss": 0.2431703994685675,
+      "accuracy": 0.905848787446505,
+      "precision": 0.9556962025316456,
+      "recall": 0.9096385542168675,
+      "sensitivity": 0.9096385542168675,
+      "specificity": 0.896551724137931,
+      "f1": 0.9320987654320988,
+      "auroc": 0.9517676617801254
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.2581450574525906,
+      "val_loss": 0.2033871206509404,
+      "accuracy": 0.920114122681883,
+      "precision": 0.9123134328358209,
+      "recall": 0.9819277108433735,
+      "sensitivity": 0.9819277108433735,
+      "specificity": 0.7684729064039408,
+      "f1": 0.9458413926499033,
+      "auroc": 0.9782084001028746
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.20414649250359493,
+      "val_loss": 0.25658956403909156,
+      "accuracy": 0.8944365192582026,
+      "precision": 0.9953271028037384,
+      "recall": 0.8554216867469879,
+      "sensitivity": 0.8554216867469879,
+      "specificity": 0.9901477832512315,
+      "f1": 0.9200863930885529,
+      "auroc": 0.9869576829485429
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.15969227872668867,
+      "val_loss": 0.18645938554946093,
+      "accuracy": 0.9343794579172611,
+      "precision": 0.9977973568281938,
+      "recall": 0.9096385542168675,
+      "sensitivity": 0.9096385542168675,
+      "specificity": 0.9950738916256158,
+      "f1": 0.9516806722689076,
+      "auroc": 0.9900241359526777
+    }
+  ],
+  "train": "train  n= 4531  NORMAL= 1146  PNEUMONIA= 3385  patients=2452",
+  "val": "val    n=  701  NORMAL=  203  PNEUMONIA=  498  patients=409",
+  "hyperparameters": {
+    "epochs": 4,
+    "lr": 0.001,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "limit": 0
+  },
+  "checkpoint": "cnn_best.pt",
+  "sha256": "d6c5e16dc206d76fd9a5cf42b93a99b8907b4defaf6b9e1d246ffad3166c5524"
+}

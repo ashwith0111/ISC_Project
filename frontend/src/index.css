@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, Consolas, monospace;
+  --color-navy-50: #f1f5fb;
+  --color-navy-100: #e1eaf5;
+  --color-navy-200: #c3d4ea;
+  --color-navy-300: #94b2d8;
+  --color-navy-500: #3a6aa8;
+  --color-navy-600: #1d4e89;
+  --color-navy-700: #163d6d;
+  --color-navy-800: #13315c;
+  --color-navy-900: #0b2545;
+  --color-navy-950: #071a33;
+}
+
+@layer base {
+  html { -webkit-font-smoothing: antialiased; }
+  body { @apply bg-slate-50 text-slate-800; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-navy-500; }
+}
+
+@layer components {
+  .card { @apply rounded-xl border border-slate-200/80 bg-white shadow-[0_1px_2px_rgba(15,23,42,0.04),0_1px_8px_rgba(15,23,42,0.04)]; }
+  .input { @apply block w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-navy-500 focus:ring-2 focus:ring-navy-100 focus:outline-none disabled:bg-slate-50; }
+  .label { @apply mb-1.5 block text-sm font-medium text-slate-700; }
+  .mono { @apply font-mono text-[12px] break-all; }
+  .th { @apply px-4 py-2.5 text-left text-xs font-semibold tracking-wide text-slate-500 uppercase; }
+  .td { @apply px-4 py-3 text-sm text-slate-700; }
+}

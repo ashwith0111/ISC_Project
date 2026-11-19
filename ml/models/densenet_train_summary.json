@@ -1,0 +1,80 @@
+{
+  "arch": "densenet",
+  "model_version": "densenet-20261119-0734",
+  "best_epoch": 4,
+  "best_val_f1": 0.9689440993788819,
+  "best_val_metrics": {
+    "epoch": 4,
+    "train_loss": 0.06554369267493099,
+    "val_loss": 0.11742252936206769,
+    "accuracy": 0.9572039942938659,
+    "precision": 1.0,
+    "recall": 0.9397590361445783,
+    "sensitivity": 0.9397590361445783,
+    "specificity": 1.0,
+    "f1": 0.9689440993788819,
+    "auroc": 0.9984766652818169
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6615443128909109,
+      "val_loss": 0.5169513691508991,
+      "accuracy": 0.8245363766048502,
+      "precision": 0.8427787934186471,
+      "recall": 0.9257028112449799,
+      "sensitivity": 0.9257028112449799,
+      "specificity": 0.5763546798029556,
+      "f1": 0.8822966507177032,
+      "auroc": 0.8958296239143767
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.16225768622858613,
+      "val_loss": 0.17273965949848955,
+      "accuracy": 0.9514978601997147,
+      "precision": 1.0,
+      "recall": 0.9317269076305221,
+      "sensitivity": 0.9317269076305221,
+      "specificity": 1.0,
+      "f1": 0.9646569646569647,
+      "auroc": 0.9966862523987575
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.08557094403862611,
+      "val_loss": 0.1808543609144344,
+      "accuracy": 0.9472182596291013,
+      "precision": 1.0,
+      "recall": 0.9257028112449799,
+      "sensitivity": 0.9257028112449799,
+      "specificity": 1.0,
+      "f1": 0.9614181438998957,
+      "auroc": 0.9985854749045443
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.06554369267493099,
+      "val_loss": 0.11742252936206769,
+      "accuracy": 0.9572039942938659,
+      "precision": 1.0,
+      "recall": 0.9397590361445783,
+      "sensitivity": 0.9397590361445783,
+      "specificity": 1.0,
+      "f1": 0.9689440993788819,
+      "auroc": 0.9984766652818169
+    }
+  ],
+  "train": "train  n= 4531  NORMAL= 1146  PNEUMONIA= 3385  patients=2452",
+  "val": "val    n=  701  NORMAL=  203  PNEUMONIA=  498  patients=409",
+  "hyperparameters": {
+    "epochs": 4,
+    "lr": 0.0001,
+    "batch_size": 32,
+    "weight_decay": 0.0001,
+    "seed": 42,
+    "limit": 0
+  },
+  "checkpoint": "densenet_best.pt",
+  "sha256": "790927ad1a7b8e771cdeb69b6ec14d2a14cd7ca6e3bfb1d1463b4cb87eb85bd5"
+}
